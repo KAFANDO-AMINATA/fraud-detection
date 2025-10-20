@@ -1,0 +1,15 @@
+# Core libraries
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+
+# Machine learning
+lightgbm
+shap
+
+# Dashboard
+streamlit
+streamlit-shap
+
