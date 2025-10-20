@@ -72,10 +72,9 @@ streamlit run app.py
 ## Exemple de visualisation
 
 ### Dashboard principal
-![Dashboard aperçu](images/dashboard.png)
-
-### Interaction avec les filtres et visualisation des scores de fraude
-![Dashboard interactif](images/dashboard.gif)
+![Dashboard aperçu](images/prediction.png)
+![Dashboard aperçu](images/explication.png)
+![Dashboard aperçu](images/explication_barres.png)
 
 ---
 
